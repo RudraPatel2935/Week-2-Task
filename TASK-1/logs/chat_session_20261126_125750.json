@@ -1,0 +1,54 @@
+{
+  "session_id": "20261126_125750",
+  "total_turns": 6,
+  "history": [
+    {
+      "timestamp": "2026-11-26T12:58:21",
+      "user_message": "What is programming?",
+      "intent": "programming",
+      "confidence": 0.251,
+      "is_context": false,
+      "bot_response": "Programming is the process of creating a set of instructions that tell a computer how to perform a task."
+    },
+    {
+      "timestamp": "2026-11-26T12:58:37",
+      "user_message": "What are its types?",
+      "intent": "programming",
+      "confidence": 1.0,
+      "is_context": true,
+      "bot_response": "there are different types of programming, including procedural programming, object-oriented programming, and functional programming."
+    },
+    {
+      "timestamp": "2026-11-26T12:58:45",
+      "user_message": "Define AI",
+      "intent": "artificial_intelligence",
+      "confidence": 0.137,
+      "is_context": false,
+      "bot_response": "It encompasses various subfields such as machine learning, natural language processing, and computer vision."
+    },
+    {
+      "timestamp": "2026-11-26T12:58:53",
+      "user_message": "How many types of it?",
+      "intent": "artificial_intelligence",
+      "confidence": 0.148,
+      "is_context": false,
+      "bot_response": "Artificial intelligence (AI) is the simulation of human intelligence in machines that are programmed to think and learn like humans."
+    },
+    {
+      "timestamp": "2026-11-26T12:59:01",
+      "user_message": "how many types of cybersecurity are there?",
+      "intent": "cybersecurity",
+      "confidence": 0.145,
+      "is_context": false,
+      "bot_response": "Cybersecurity is the practice of protecting systems, networks, and programs from digital attacks."
+    },
+    {
+      "timestamp": "2026-11-26T12:59:12",
+      "user_message": "what we can achieve through education?",
+      "intent": "education",
+      "confidence": 0.231,
+      "is_context": false,
+      "bot_response": "Education is the process of facilitating learning, or the acquisition of knowledge, skills, values, beliefs, and habits."
+    }
+  ]
+}

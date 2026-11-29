@@ -1,0 +1,102 @@
+{
+  "session_id": "20261126_125154",
+  "total_turns": 12,
+  "history": [
+    {
+      "timestamp": "2026-11-26T12:52:38",
+      "user_message": "What is programming?",
+      "intent": "programming",
+      "confidence": 0.251,
+      "is_context": false,
+      "bot_response": "Programming involves writing code in various programming languages to build software applications."
+    },
+    {
+      "timestamp": "2026-11-26T12:52:45",
+      "user_message": "Define AI",
+      "intent": "fallback",
+      "confidence": 0.137,
+      "is_context": false,
+      "bot_response": "Sorry, I couldn't understand your question. Could you rephrase it?"
+    },
+    {
+      "timestamp": "2026-11-26T12:52:52",
+      "user_message": "how many types of cybersecurity are there",
+      "intent": "fallback",
+      "confidence": 0.145,
+      "is_context": false,
+      "bot_response": "Sorry, I couldn't understand your question. Could you rephrase it?"
+    },
+    {
+      "timestamp": "2026-11-26T12:52:59",
+      "user_message": "how many types of cybersecurity are there?",
+      "intent": "fallback",
+      "confidence": 0.145,
+      "is_context": false,
+      "bot_response": "Sorry, I couldn't understand your question. Could you rephrase it?"
+    },
+    {
+      "timestamp": "2026-11-26T12:53:04",
+      "user_message": "Explain programming",
+      "intent": "programming",
+      "confidence": 0.282,
+      "is_context": false,
+      "bot_response": "there are different types of programming, including procedural programming, object-oriented programming, and functional programming."
+    },
+    {
+      "timestamp": "2026-11-26T12:53:12",
+      "user_message": "Define education",
+      "intent": "education",
+      "confidence": 0.168,
+      "is_context": false,
+      "bot_response": "We can achieve personal growth, career advancement, and societal development through education."
+    },
+    {
+      "timestamp": "2026-11-26T12:53:36",
+      "user_message": "What is AI",
+      "intent": "artificial_intelligence",
+      "confidence": 0.157,
+      "is_context": false,
+      "bot_response": "AI involves creating algorithms and models that enable computers to perform tasks that typically require human intelligence."
+    },
+    {
+      "timestamp": "2026-11-26T12:53:51",
+      "user_message": "How many types of it?",
+      "intent": "fallback",
+      "confidence": 0.148,
+      "is_context": false,
+      "bot_response": "Sorry, I couldn't understand your question. Could you rephrase it?"
+    },
+    {
+      "timestamp": "2026-11-26T12:54:03",
+      "user_message": "what are its types?",
+      "intent": "artificial_intelligence",
+      "confidence": 1.0,
+      "is_context": true,
+      "bot_response": "there are different types of AI, including narrow AI, general AI, and superintelligent AI."
+    },
+    {
+      "timestamp": "2026-11-26T12:54:24",
+      "user_message": "Which is the best spot for traveling?",
+      "intent": "travel",
+      "confidence": 0.182,
+      "is_context": false,
+      "bot_response": "It allows individuals to experience new cultures, cuisines, and landscapes, broadening their perspectives."
+    },
+    {
+      "timestamp": "2026-11-26T12:54:41",
+      "user_message": "Tell me more",
+      "intent": "travel",
+      "confidence": 1.0,
+      "is_context": true,
+      "bot_response": "The best sport for traveling can vary depending on personal preferences, but activities like hiking, surfing, and skiing are popular choices for travelers seeking adventure."
+    },
+    {
+      "timestamp": "2026-11-26T12:56:33",
+      "user_message": "exit",
+      "intent": "system_exit",
+      "confidence": 1.0,
+      "is_context": false,
+      "bot_response": "Conversation ended!"
+    }
+  ]
+}

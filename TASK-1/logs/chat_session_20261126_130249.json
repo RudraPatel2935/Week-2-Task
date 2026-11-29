@@ -1,0 +1,78 @@
+{
+  "session_id": "20261126_130249",
+  "total_turns": 9,
+  "history": [
+    {
+      "timestamp": "2026-11-26T13:03:00",
+      "user_message": "What is programming?",
+      "intent": "programming",
+      "confidence": 0.251,
+      "is_context": false,
+      "bot_response": "Programming is the process of creating a set of instructions that tell a computer how to perform a task."
+    },
+    {
+      "timestamp": "2026-11-26T13:03:06",
+      "user_message": "What are its types?",
+      "intent": "programming",
+      "confidence": 1.0,
+      "is_context": true,
+      "bot_response": "there are different types of programming, including procedural programming, object-oriented programming, and functional programming."
+    },
+    {
+      "timestamp": "2026-11-26T13:03:10",
+      "user_message": "Define AI",
+      "intent": "artificial_intelligence",
+      "confidence": 0.137,
+      "is_context": false,
+      "bot_response": "It encompasses various subfields such as machine learning, natural language processing, and computer vision."
+    },
+    {
+      "timestamp": "2026-11-26T13:03:19",
+      "user_message": "How many types of it?",
+      "intent": "artificial_intelligence",
+      "confidence": 1.0,
+      "is_context": true,
+      "bot_response": "there are different types of AI, including narrow AI, general AI, and superintelligent AI."
+    },
+    {
+      "timestamp": "2026-11-26T13:03:25",
+      "user_message": "how many types of cybersecurity are there?",
+      "intent": "artificial_intelligence",
+      "confidence": 1.0,
+      "is_context": true,
+      "bot_response": "there are different types of AI, including narrow AI, general AI, and superintelligent AI."
+    },
+    {
+      "timestamp": "2026-11-26T13:03:45",
+      "user_message": "reset",
+      "intent": "system_reset",
+      "confidence": 1.0,
+      "is_context": false,
+      "bot_response": "Conversation context cleared!"
+    },
+    {
+      "timestamp": "2026-11-26T13:03:47",
+      "user_message": "Chatbot: Hello! Ask a question or type 'Reset Context' to clear memory.\n\nYou: What is programming?\nChatbot: Programming is the process of creating a set of instructions that tell a computer how to perform a task.\n[Predicted Intent: programming | Confidence: 0.251]\n\nYou: What are its types?\nChatbot: there are different types of programming, including procedural programming, object-oriented programming, and functional programming.\n[Context Intent: programming | Confidence: 1.000]\n\nYou: Define AI\nChatbot: It encompasses various subfields such as machine learning, natural language processing, and computer vision.\n[Predicted Intent: artificial_intelligence | Confidence: 0.137]\n\nYou: How many types of it?\nChatbot: there are different types of AI, including narrow AI, general AI, and superintelligent AI.\n[Context Intent: artificial_intelligence | Confidence: 1.000]\n\nYou: how many types of cybersecurity are there?\nChatbot: there are different types of AI, including narrow AI, general AI, and superintelligent AI.\n[Context Intent: artificial_intelligence | Confidence: 1.000]",
+      "intent": "fallback",
+      "confidence": 0.0,
+      "is_context": false,
+      "bot_response": "Sorry, I couldn't understand your question. Could you rephrase it?"
+    },
+    {
+      "timestamp": "2026-11-26T13:03:49",
+      "user_message": "reset",
+      "intent": "system_reset",
+      "confidence": 1.0,
+      "is_context": false,
+      "bot_response": "Conversation context cleared!"
+    },
+    {
+      "timestamp": "2026-11-26T13:03:58",
+      "user_message": "how many types of cybersecurity are there?",
+      "intent": "fallback",
+      "confidence": 0.0,
+      "is_context": false,
+      "bot_response": "Sorry, I couldn't understand your question. Could you rephrase it?"
+    }
+  ]
+}

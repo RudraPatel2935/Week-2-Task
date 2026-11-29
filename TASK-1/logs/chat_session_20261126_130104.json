@@ -1,0 +1,30 @@
+{
+  "session_id": "20261126_130104",
+  "total_turns": 3,
+  "history": [
+    {
+      "timestamp": "2026-11-26T13:01:20",
+      "user_message": "What is programming?",
+      "intent": "programming",
+      "confidence": 0.251,
+      "is_context": false,
+      "bot_response": "Programming involves writing code in various programming languages to build software applications."
+    },
+    {
+      "timestamp": "2026-11-26T13:01:27",
+      "user_message": "What are its types?",
+      "intent": "programming",
+      "confidence": 1.0,
+      "is_context": true,
+      "bot_response": "there are different types of programming, including procedural programming, object-oriented programming, and functional programming."
+    },
+    {
+      "timestamp": "2026-11-26T13:01:31",
+      "user_message": "Define AI",
+      "intent": "artificial_intelligence",
+      "confidence": 0.137,
+      "is_context": false,
+      "bot_response": "there are different types of AI, including narrow AI, general AI, and superintelligent AI."
+    }
+  ]
+}
